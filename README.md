@@ -9,7 +9,9 @@
 
 
 
-## Sobre mim
+ <h2 align="center">
+  SOBRE MIM
+</h2>
 
 - Técnico Médio de Informática.
   
@@ -21,7 +23,9 @@
   
 - Em constante aprendizagem e desenvolvimento tecnológico.
 
-## 🛠️ Tecnologias e Ferramentas
+<h2 align="center">
+  Tecnologias e Ferramentas
+</h2> 
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,git,github,vscode" />
@@ -33,17 +37,28 @@
 - SQL
 - MySQL
 
-## 📊 GitHub Statistics
+
+<h2 align="center">
+  GitHub Statistics
+</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TEU_USERNAME&show_icons=true&theme=tokyonight" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=The-Perfect-Courtier&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="GitHub Statistics"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TEU_USERNAME&layout=compact&theme=tokyonight" />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=The-Perfect-Courtier&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+  />
 </p>
 
-## 🌐 Connect with me
+<h2 align="center">
+  Connect with me
+</h2>
 
 <p align="left">
   <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/joel-da-silva-neto-b12909418?utm_source=share_via&utm_content=profile&utm_medium=member_android">
