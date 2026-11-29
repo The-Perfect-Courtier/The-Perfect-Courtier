@@ -24,14 +24,14 @@
 - Em constante aprendizagem e desenvolvimento tecnológico.
 
 <h2 align="center">
-  Tecnologias e Ferramentas
+  TECNOLOGIA & FERRAMENTAS 
 </h2> 
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,git,github,vscode" />
 </p>
 
-**Outras ferramentas:**
+**OUTRAS FERRAMENTAS:**
 - Power BI
 - Microsoft Excel
 - SQL
@@ -39,7 +39,7 @@
 
 
 <h2 align="center">
-  GitHub Statistics
+  GITHUB STATISTICS 
 </h2>
 
 <p align="center">
@@ -57,12 +57,15 @@
 </p>
 
 <h2 align="center">
-  Connect with me
+  CONNECT WITH ME 
 </h2>
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/joel-da-silva-neto-b12909418?utm_source=share_via&utm_content=profile&utm_medium=member_android">
-    LinkedIn
+<p align="center">
+  <a href="https://www.linkedin.com/in/joel-da-silva-neto-b12909418" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+
+  <a href="https://www.facebook.com/joeldasilva.ac" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
   </a>
 </p>
-
