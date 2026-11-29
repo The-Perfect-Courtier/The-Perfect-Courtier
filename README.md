@@ -36,6 +36,10 @@
 - Microsoft Excel
 - SQL
 - MySQL
+- Windows server infrastructure
+- Network Monitoring
+- Virtualization Lab
+- IT Automation 
 
 
 <h2 align="center">
